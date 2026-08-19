@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ResearchMind</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="hero">
+
+        <div class="logo">🧠</div>
+
+        <h1>ResearchMind</h1>
+
+        <h2>AI Research Paper Analyzer</h2>
+
+        <p>
+            Upload a research paper, report or study material
+            and quickly discover its most important information.
+        </p>
+
+    </div>
+
+
+    <form action="/" method="POST"
+          enctype="multipart/form-data">
+
+        <div class="upload-box">
+
+            <div class="upload-icon">📄</div>
+
+            <h3>Upload PDF Document</h3>
+
+            <p>
+                Supported format: PDF
+            </p>
+
+            <input type="file"
+                   name="document"
+                   accept=".pdf"
+                   required>
+
+        </div>
+
+
+        <button type="submit">
+            🔍 Analyze Document
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
