@@ -1,1 +1,9 @@
-uploads/
+# Secrets and local environment
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+instance/
+uploads/*
+!uploads/.gitkeep

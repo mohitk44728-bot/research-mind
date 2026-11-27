@@ -1,4 +1,5 @@
 Flask
 pypdf
 gunicorn
-
+google-genai
+python-dotenv

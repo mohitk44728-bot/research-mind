@@ -1,64 +1,6 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>ResearchMind</title>
-
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='style.css') }}">
-</head>
-
-<body>
-
-<div class="container">
-
-    <div class="hero">
-
-        <div class="logo">🧠</div>
-
-        <h1>ResearchMind</h1>
-
-        <h2>AI Research Paper Analyzer</h2>
-
-        <p>
-            Upload a research paper, report or study material
-            and quickly discover its most important information.
-        </p>
-
-    </div>
-
-
-    <form action="/" method="POST"
-          enctype="multipart/form-data">
-
-        <div class="upload-box">
-
-            <div class="upload-icon">📄</div>
-
-            <h3>Upload PDF Document</h3>
-
-            <p>
-                Supported format: PDF
-            </p>
-
-            <input type="file"
-                   name="document"
-                   accept=".pdf"
-                   required>
-
-        </div>
-
-
-        <button type="submit">
-            🔍 Analyze Document
-        </button>
-
-    </form>
-
-</div>
-
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ResearchMind | AI Document Intelligence</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><main class="container"><header class="hero"><div class="logo">🧠</div><div class="eyebrow">AI-POWERED DOCUMENT INTELLIGENCE</div><h1>Research<span>Mind</span></h1><h2>Understand more. Research smarter.</h2><p>Upload a research paper, textbook or report to generate an AI summary and ask questions directly from your document.</p></header>
+{% with messages = get_flashed_messages(with_categories=true) %}{% for category, message in messages %}<div class="alert">{{ message }}</div>{% endfor %}{% endwith %}
+<form action="/" method="POST" enctype="multipart/form-data" class="upload-card"><div class="upload-icon">📄</div><h3>Upload your PDF</h3><p>Choose a text-based PDF (maximum 25 MB)</p><input type="file" name="document" accept="application/pdf,.pdf" required><button type="submit">✨ Analyze with AI</button><div class="privacy">Your API key stays in your local .env file.</div></form>
+<section class="feature-grid"><article><b>⚡</b><h3>Smart Summary</h3><p>Get the core ideas without reading every page.</p></article><article><b>💬</b><h3>Chat with PDF</h3><p>Ask questions and get document-grounded answers.</p></article><article><b>🎯</b><h3>Research Insights</h3><p>Explore topics, findings and key points.</p></article></section><footer>RESEARCHMIND · YOUR AI RESEARCH COMPANION</footer></main></body></html>
